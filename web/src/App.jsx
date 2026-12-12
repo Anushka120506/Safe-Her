@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { ShieldCheck, MapPin, Phone, Users, Plus, Trash2, Navigation, Heart, AlertTriangle, X } from 'lucide-react';
 
 const KEY = 'safeher.contacts.v1';
@@ -25,7 +25,7 @@ export default function App() {
   }
   function shareLocation() {
     if (!navigator.geolocation) { setNotice('Location is not supported by this browser.'); return; }
-    setLocation('Requesting permission…');
+    setLocation('Requesting permissionâ€¦');
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => setLocation(`${coords.latitude.toFixed(5)}, ${coords.longitude.toFixed(5)}`),
       () => { setLocation('Location permission unavailable'); setNotice('Allow location access in your browser settings.'); },
@@ -92,6 +92,6 @@ export default function App() {
       <p className="modal-tip">If you are in immediate danger in India, call <b>112</b> now.</p>
       <div className="modal-actions"><button className="secondary-button" onClick={()=>setShowSos(false)}>Go back</button><a className="primary-button" href="tel:112"><Phone size={17}/> Call 112</a></div>
     </section></div>}
-    <footer>SafeHer · Built with care · Prototype v1.0</footer>
+    <footer>SafeHer Â· Built with care Â· Prototype v1.0</footer>
   </main>;
 }
